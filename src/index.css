@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-grid-border: #374151;
+  --color-grid-box-border: #1f2937;
+  --color-cell-original: #e0e7ff;
+  --color-cell-solved: #dcfce7;
+  --color-cell-error: #fee2e2;
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+}
